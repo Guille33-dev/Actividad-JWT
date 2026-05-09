@@ -1,0 +1,30 @@
+{
+  "name": "ud5-act-entrega-final",
+  "version": "1.0.0",
+  "description": "Actividad entregable UD5 basada en la UD4: dotenv, modelo User, autenticación JWT y autorización por roles",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js",
+    "check": "node --check index.js && node --check db.js && node --check app.js && node --check routes/authRoutes.js && node --check middlewares/authMiddleware.js && node --check middlewares/roleMiddleware.js && node --check models/User.js",
+    "seed:admin": "node scripts/createAdmin.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "express",
+    "mongoose",
+    "dotenv",
+    "jwt",
+    "authentication",
+    "authorization"
+  ],
+  "author": "guillermo suarez",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.5.3"
+  }
+}
